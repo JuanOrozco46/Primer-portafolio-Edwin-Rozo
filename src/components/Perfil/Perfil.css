@@ -1,0 +1,27 @@
+.perfil {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.perfil_imagen {
+    width: 180px;
+    height: 180px;
+    border-radius:50%;
+    object-fit:cover;
+    border: 4px solid #38bdf8;
+}
+
+.perfil_rol {
+    color:#94a3b8;
+    font-size:1.1rem;
+}
+
+@media (max-width:600px) {
+    .perfil_imagen {
+        width:30px;
+        height:130px;
+    }
+}
